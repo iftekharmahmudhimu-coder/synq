@@ -1,0 +1,9 @@
+laravel/vendor/
+laravel/composer.lock
+laravel/.phpunit.cache/
+dart/.dart_tool/
+dart/pubspec.lock
+dart/build/
+.idea/
+.vscode/
+laravel/.phpunit.result.cache

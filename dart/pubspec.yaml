@@ -1,0 +1,20 @@
+name: synq
+description: >-
+  Offline-first sync for Flutter and Dart apps with a Laravel backend.
+  Writes go to local SQLite first and sync in the background, with
+  field-level conflict handling.
+version: 0.1.0
+repository: https://github.com/your-org/synq
+
+environment:
+  sdk: ^3.4.0
+
+dependencies:
+  http: ^1.2.0
+  sqflite_common: ^2.5.0
+  uuid: ^4.4.0
+
+dev_dependencies:
+  lints: ^5.0.0
+  sqflite_common_ffi: ^2.3.0
+  test: ^1.25.0

@@ -1,0 +1,6 @@
+include: package:lints/recommended.yaml
+
+analyzer:
+  exclude:
+    # A Flutter app snippet; it needs the Flutter SDK to analyze.
+    - example/**
