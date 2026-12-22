@@ -1,0 +1,8 @@
+# Keep the Composer download (dist) to the Laravel package only.
+/dart            export-ignore
+/docs            export-ignore
+/laravel/tests   export-ignore
+/laravel/phpunit.xml export-ignore
+/laravel/composer.json export-ignore
+/.gitattributes  export-ignore
+/.gitignore      export-ignore
